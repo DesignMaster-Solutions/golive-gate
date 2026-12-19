@@ -3,7 +3,8 @@
 ## Scope and judging relevance
 
 Submission: [Go-Live Gate, BUIDL 50472](https://dorahacks.io/buidl/50472),
-[submission PR #112](https://github.com/cortensor/community-projects/pull/112).
+submission PR #112 in `cortensor/community-projects` (that repository stopped being publicly
+reachable by 19 December 2026, so the PR is named here without a link).
 The [official Hackathon #5 criteria](https://docs-v2.cortensor.network/ecosystem/hackathon-5/#evaluation)
 assign 25% to working functionality/useful outcome and 25% to building-block findings/improvement feedback.
 This is a correction to my application, not a claim of a defect in OpenMinion itself.
